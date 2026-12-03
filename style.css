@@ -338,7 +338,8 @@ caption {
     text-align: left;
 }
 
-th, td {
+th,
+td {
     border: 1px solid #DFD5C7;
     padding: 12px 14px;
     text-align: left;
